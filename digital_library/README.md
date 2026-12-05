@@ -20,9 +20,9 @@ Completar o ajustar esta tabla con el reparto confirmado por el equipo antes de 
 
 | Integrante | Responsabilidades |
 | --- | --- |
-| [Nombre del integrante 1] | Backend AdonisJS, API y persistencia |
-| [Nombre del integrante 2] | Flutter, pantallas y experiencia de usuario |
-| [Nombre del integrante 3] | Pruebas, documentación y presentación |
+| Miguel Angel y Jonathan | Backend AdonisJS, API y persistencia |
+| Jonathan y Axel | Flutter, pantallas y experiencia de usuario |
+| Axel y Edmundo | Pruebas, documentación y presentación |
 
 ## Tecnologías
 
